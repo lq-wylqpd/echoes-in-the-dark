@@ -59,10 +59,9 @@ public final class Compatibility {
         if (ModList.get().isLoaded("torohealth")) mods.add("ToroHealth");
         if (ModList.get().isLoaded("enhancedvisuals")) mods.add("EnhancedVisuals");
         boolean hasOverlays = !mods.isEmpty();
-        if (isIrisOrOculusLoaded()) mods.add("Iris/Oculus");
         shown = true;
-        if (!mods.isEmpty()) {
-            client.setScreen(new Notice(parent, String.join(" · ", mods), hasOverlays));
+        if (hasOverlays) {
+            client.setScreen(new Notice(parent, String.join(" · ", mods), true));
         }
     }
 

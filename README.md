@@ -20,7 +20,7 @@
 
 1. **贴身触觉与流体边界**
    - 仅渲染玩家身体碰撞箱周围（默认 `0.24` 格）直接接触的方块表面、手部高度附近（`0.70` 格）可摸到的台面、箱子等动态方块实体以及水流/岩浆流体边界。
-   - 经内置核心着色器降饱和度处理（默认 `0.36`），呈现克制的触觉空间感，同时完整保留玩家自身模型。
+   - 以低饱和度触觉着色呈现贴身空间感，同时保留玩家自身模型。
 
 2. **空间听觉声呐与声源轮廓**
    - 实时捕获 `96` 格内的空间音效（同屏最多显示 `6` 个声源 + 自身脚步），与 OpenAL 声道时长同步绘制穿墙可见的彩色声纹波环与名称标签：
@@ -56,7 +56,7 @@
 
 - 配置文件自动生成于 `config/blind-perception.json`（含 `22` 项客户端参数，可自由调整贴触半径、触觉饱和度、声源距离、声纹上限、盲杖扫描范围/射线数/记忆点数上限/亮度/片元尺寸，以及光影/HUD 兼容开关）。
 - 内置可选兼容（仅在对应模组安装时自动生效，未安装时零开销）：
-  - **Iris / Oculus**：暗夜状态下自动绕过光影最终合成以保持纯黑感知，并可在启动兼容弹窗中一键临时关闭/恢复光影。
+  - **Oculus / Iris**：暗夜状态下自动绕过光影最终合成以保持纯黑感知（仅在 **Oculus + VanillaPlus** 下实测，未测试其他光影加载器或其他光影包）。
   - **Jade / ToroHealth / EnhancedVisuals**：暗夜状态下自动屏蔽可能泄露视野的信息覆盖层。
   - **FirstPersonModel / Yes Steve Model (YSM 2 & 3)**：第一人称自身身体与自定义模型头部安全适配。
 
@@ -94,7 +94,9 @@ Output jar: `build/libs/echoes-in-the-dark-1.0.0.jar`.
 
 ## 免责声明与维护说明 / Disclaimer & Maintenance
 
+- **Vibe Coding 说明**：本项目为 **Vibe Coding（AI 辅助编程）** 产物，作者本人编程能力相当有限。
+- **光影测试范围**：仅在 **Oculus + VanillaPlus** 光影下实测，未测试其他光影加载器或其他光影包。
 - **免责声明**：本作品按「现状（AS IS）」免费开源提供，安装或更新前请务必备份游戏存档；作者不对因版本冲突、模组组合或使用本作品造成的任何存档损坏或其他损失承担责任。
 - **维护说明**：本项目为个人兴趣作品，**随缘维护**，不保证回复或修复所有 Issue，也不承诺跟进后续 Minecraft / Forge 版本迁移；欢迎在遵守 MIT 许可协议的前提下自行 Fork 修改或移植。
 
-*Disclaimer & Maintenance: Provided "AS IS" under the MIT License — please back up your worlds before installing. This is a casual personal hobby project maintained on a best-effort basis with no guarantee of ongoing updates or future version ports; forks and PRs are welcome under the license.*
+*Disclaimer & Maintenance: This project was built via **vibe coding** (AI-assisted development); the author's own programming skills are quite limited. Tested only with **Oculus + VanillaPlus** shaders — other shader loaders and shader packs are untested. Provided "AS IS" under the MIT License; maintained casually on a best-effort basis with no guarantee of future version ports.*
