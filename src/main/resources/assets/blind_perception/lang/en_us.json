@@ -1,0 +1,22 @@
+{
+  "item.blind_perception.blindfold": "Blindfold",
+  "item.blind_perception.cane": "White Cane",
+  "blind_perception.compat.title": "Echoes in the Dark — Compatibility",
+  "blind_perception.compat.body": "These overlays or shaders can affect dark perception. Choices apply to this session.",
+  "blind_perception.compat.hud_on": "Hide overlays in dark mode: On",
+  "blind_perception.compat.hud_off": "Hide overlays in dark mode: Off",
+  "blind_perception.compat.iris_off": "Disable shaders (Iris/Oculus) for this session",
+  "blind_perception.compat.iris_restore": "Restore shader setting (Iris/Oculus)",
+  "blind_perception.compat.iris_failed": "Unable to switch shaders. Please toggle them in the shader menu.",
+  "blind_perception.sound.zombie": "Zombie groans",
+  "blind_perception.sound.lava_pop": "Lava pops",
+  "blind_perception.sound.rain": "Rain",
+  "blind_perception.sound.water": "Flowing water",
+  "message.blind_perception.blinded": "§8The world fades into quiet darkness.",
+  "message.blind_perception.cured": "§aLight returns to your sight.",
+  "command.blind_perception.afflicted": "§8%s entered persistent dark mode.",
+  "command.blind_perception.cured": "§a%s regained normal vision.",
+  "command.blind_perception.status": "%s: persistent dark mode=%s, dark perception active=%s",
+  "command.blind_perception.yes": "yes",
+  "command.blind_perception.no": "no"
+}

@@ -1,0 +1,7 @@
+{
+  "vertex": "blind_perception:contact_color",
+  "fragment": "blind_perception:contact_color",
+  "attributes": ["Position", "UV0"],
+  "samplers": [{"name": "Sampler0"}],
+  "uniforms": [{"name": "Saturation", "type": "float", "count": 1, "values": [1.0]}]
+}

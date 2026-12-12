@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "blind_perception"
+version = "1.0.0"
+displayName = "Echoes in the Dark (暗夜回声)"
+authors = "LQ丶 (lq.wylqpd)"
+logoFile = "logo.png"
+description = '''
+Inspired by Scanner Sombre, Echoes in the Dark transforms Minecraft into a non-visual sensory experience: explore through tactile contact surfaces, fluid boundaries, spatial acoustic rings with sound labels, and a white cane that maps nearby blocks and creatures into static LiDAR point-cloud memory. Includes a reversible blindfold, a persistent dark-perception mode, and survival vision recovery.
+'''
+
+[[dependencies.blind_perception]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.blind_perception]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"

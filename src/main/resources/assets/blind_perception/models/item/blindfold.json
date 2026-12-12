@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {"layer0": "blind_perception:item/blindfold"},
+  "display": {
+    "head": {
+      "rotation": [0, 180, 0],
+      "translation": [0, 0.5, -7.65],
+      "scale": [0.95, 0.72, 1]
+    }
+  }
+}

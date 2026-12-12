@@ -1,0 +1,22 @@
+{
+  "item.blind_perception.blindfold": "眼罩",
+  "item.blind_perception.cane": "盲杖",
+  "blind_perception.compat.title": "暗夜回声 · 兼容性提醒",
+  "blind_perception.compat.body": "这些模组的提示或光影可能影响暗夜感知。设置仅在本次运行生效。",
+  "blind_perception.compat.hud_on": "暗夜状态下屏蔽提示：开启",
+  "blind_perception.compat.hud_off": "暗夜状态下屏蔽提示：关闭",
+  "blind_perception.compat.iris_off": "本次运行关闭光影 (Iris/Oculus)",
+  "blind_perception.compat.iris_restore": "恢复光影设置 (Iris/Oculus)",
+  "blind_perception.compat.iris_failed": "切换光影失败，请在光影菜单中手动处理。",
+  "blind_perception.sound.zombie": "僵尸低吼",
+  "blind_perception.sound.lava_pop": "岩浆冒泡",
+  "blind_perception.sound.rain": "雨声",
+  "blind_perception.sound.water": "流水声",
+  "message.blind_perception.blinded": "§8世界归于沉寂与黑暗。",
+  "message.blind_perception.cured": "§a光线重新涌入视野。",
+  "command.blind_perception.afflicted": "§8%s 进入了持久暗夜模式。",
+  "command.blind_perception.cured": "§a%s 恢复了正常视野。",
+  "command.blind_perception.status": "%s：持久暗夜模式=%s，当前暗夜感知=%s",
+  "command.blind_perception.yes": "是",
+  "command.blind_perception.no": "否"
+}
