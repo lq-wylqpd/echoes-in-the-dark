@@ -9,6 +9,8 @@ displayName = "Echoes in the Dark (暗夜回声)"
 authors = "LQ丶 (lq.wylqpd)"
 logoFile = "logo.png"
 description = '''
+Free & open-source by LQ丶 (github.com/lq-wylqpd). If you paid for this, you were scammed — demand a refund immediately. / 免费开源，付费即被骗，请立刻退款。
+
 Inspired by Scanner Sombre, Echoes in the Dark transforms Minecraft into a non-visual sensory experience: explore through tactile contact surfaces, fluid boundaries, spatial acoustic rings with sound labels, and a white cane that maps nearby blocks and creatures into static LiDAR point-cloud memory. Includes a reversible blindfold, a persistent dark-perception mode, and survival vision recovery.
 '''
 

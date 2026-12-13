@@ -60,6 +60,16 @@ public final class BlindPerception {
                 BlindCommand.register(event.getDispatcher()));
         MinecraftForge.EVENT_BUS.addListener((PlayerEvent.Clone event) ->
                 Blindness.setInnate(event.getEntity(), Blindness.isInnate(event.getOriginal())));
+        MinecraftForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedInEvent event) -> {
+            if (event.getEntity() instanceof net.minecraft.server.level.ServerPlayer player) {
+                var data = player.getPersistentData();
+                if (!data.getBoolean("blind_perception_free_notice_shown")) {
+                    data.putBoolean("blind_perception_free_notice_shown", true);
+                    player.sendSystemMessage(net.minecraft.network.chat.Component.literal(
+                            "§e[暗夜回声] §f免费开源作品（作者 §bLQ丶§f · github.com/lq-wylqpd）。花钱买的就是被倒卖狗坑了，别犹豫立刻去申请退款并差评！"));
+                }
+            }
+        });
     }
 
     private static final class BlindfoldItem extends Item implements Equipable {
